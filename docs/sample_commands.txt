@@ -1,0 +1,77 @@
+DNS Tunnel Forensic Analyzer - Sample Commands
+
+1. Go to the project folder:
+
+cd ~/Documents/HD_DNS_Tunneling_Forensics_Final
+
+2. Create a Python virtual environment:
+
+python3 -m venv venv
+
+3. Activate the virtual environment:
+
+source venv/bin/activate
+
+4. Install Python dependencies:
+
+pip install -r requirements.txt
+
+5. Run the Streamlit application:
+
+streamlit run app.py
+
+6. Open the web interface:
+
+http://localhost:8501
+
+7. Run single PCAP analysis:
+
+In the Streamlit sidebar:
+- Select Tool Mode: Single PCAP Analysis
+- Select Suspicious sample PCAP, Normal baseline PCAP, or Upload new PCAP
+- Click Run Single PCAP Analysis
+
+8. Run default comparison analysis:
+
+In the Streamlit sidebar:
+- Select Tool Mode: Default Suspicious vs Normal Comparison
+- Click Run Default Comparison
+
+9. Check generated outputs:
+
+tree -L 4 case_outputs
+
+10. Open generated PDF report:
+
+xdg-open case_outputs/<case_name>/04_final_report/final_report.pdf
+
+Replace <case_name> with the actual generated case folder name.
+
+11. Check evidence hash:
+
+cat case_outputs/<case_name>/evidence/evidence_hash.txt
+
+12. Check detection summary:
+
+cat case_outputs/<case_name>/02_detection/detection_summary.csv
+
+13. Check IOC summary:
+
+cat case_outputs/<case_name>/03_correlation/ioc_summary.csv
+
+14. Check evidence timeline:
+
+head case_outputs/<case_name>/03_correlation/evidence_timeline.csv
+
+15. Zip project folder for submission:
+
+cd ~/Documents
+
+zip -r HD_DNS_Tunneling_Forensics_Final.zip HD_DNS_Tunneling_Forensics_Final \
+-x "HD_DNS_Tunneling_Forensics_Final/venv/*" \
+-x "HD_DNS_Tunneling_Forensics_Final/__pycache__/*" \
+-x "HD_DNS_Tunneling_Forensics_Final/*/__pycache__/*" \
+-x "HD_DNS_Tunneling_Forensics_Final/*/*/__pycache__/*"
+
+Important:
+Do not include the venv folder in the final zip file.

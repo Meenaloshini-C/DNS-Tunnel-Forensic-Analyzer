@@ -1,0 +1,10 @@
+reason,count
+very high repeated queries to same base domain,3173
+repeated queries to same base domain,1316
+moderate entropy,961
+multiple queries to same base domain,890
+no strong tunneling indicator,382
+high entropy/random-looking query,76
+long DNS label,6
+hex-like encoded first label,6
+many DNS labels/subdomains,4

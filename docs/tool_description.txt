@@ -1,0 +1,59 @@
+DNS Tunnel Forensic Analyzer - Tool Description
+
+Tool Name:
+DNS Tunnel Forensic Analyzer
+
+Tool Type:
+Local web-based digital forensic analysis toolkit
+
+Purpose:
+DNS Tunnel Forensic Analyzer is designed to investigate DNS tunneling and covert DNS communication from PCAP evidence. It allows an investigator to select a suspicious PCAP, select a normal baseline PCAP, or upload a new PCAP file. The tool then runs an automated forensic workflow to preserve evidence, extract DNS artefacts, detect suspicious DNS tunneling behaviour, correlate evidence, and generate final reports.
+
+Problem Addressed:
+DNS traffic is normally allowed in most networks, so attackers may abuse it to hide command-and-control communication or data transfer. Manual DNS investigation can be time-consuming because tools like TShark, Zeek, and Suricata produce separate outputs. This tool combines those outputs and adds custom Python detection logic to support faster and more structured investigation.
+
+Target Users:
+- Digital forensic investigators
+- SOC analysts
+- Incident responders
+- Network security analysts
+- Cybersecurity students and researchers
+
+Tools Integrated:
+- TShark: extracts DNS fields from PCAP files
+- Zeek: generates dns.log and conn.log forensic logs
+- Suricata: generates eve.json DNS and flow events
+- Python: performs feature extraction, scoring, correlation, and reporting
+- Streamlit: provides the local web interface
+
+Main Features:
+- PCAP selection and upload
+- SHA-256 evidence hashing
+- DNS field extraction using TShark
+- Zeek and Suricata log generation
+- DNS feature extraction
+- DNS tunneling risk scoring
+- IOC summary generation
+- Evidence timeline generation
+- Final TXT, Markdown, and PDF report generation
+- Suspicious vs normal PCAP comparison charts
+
+Detection Indicators:
+The tool checks for long DNS queries, long labels, high entropy/random-looking subdomains, repeated base domains, TXT/MX/CNAME query usage, hex-like encoded labels, and NXDOMAIN responses where available.
+
+Main Outputs:
+- evidence_hash.txt
+- dns_fields.tsv
+- clean_dns_features.csv
+- detection_report.csv
+- detection_summary.csv
+- ioc_summary.csv
+- evidence_timeline.csv
+- final_report.pdf
+- generated charts
+
+Created Tool Contribution:
+The project enhances existing forensic tools by integrating their outputs into one local web-based toolkit. Instead of using TShark, Zeek, and Suricata separately, the tool automates the workflow, applies custom DNS tunneling detection logic, correlates evidence, and produces investigator-ready reports.
+
+Conclusion:
+DNS Tunnel Forensic Analyzer provides a practical forensic workflow for DNS tunneling investigation. It supports evidence preservation, automated analysis, multi-tool correlation, reporting, and comparison-based validation.

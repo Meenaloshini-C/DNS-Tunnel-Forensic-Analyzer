@@ -1,0 +1,26 @@
+------------------------------------------------------------------------------------
+Date: 5/27/2026 -- 13:20:03 (uptime: 0d, 00h 00m 01s)
+------------------------------------------------------------------------------------
+Counter                                       | TM Name                   | Value
+------------------------------------------------------------------------------------
+decoder.pkts                                  | Total                     | 5966
+decoder.bytes                                 | Total                     | 677481
+decoder.ipv4                                  | Total                     | 5966
+decoder.ethernet                              | Total                     | 5966
+decoder.udp                                   | Total                     | 5966
+decoder.avg_pkt_size                          | Total                     | 113
+decoder.max_pkt_size                          | Total                     | 419
+flow.udp                                      | Total                     | 1785
+flow.wrk.spare_sync_avg                       | Total                     | 100
+flow.wrk.spare_sync                           | Total                     | 18
+flow.wrk.flows_evicted                        | Total                     | 67
+app_layer.flow.dns_udp                        | Total                     | 1785
+app_layer.tx.dns_udp                          | Total                     | 5966
+flow.mgr.full_hash_pass                       | Total                     | 1
+flow.spare                                    | Total                     | 9700
+flow.mgr.rows_maxlen                          | Total                     | 1
+flow.mgr.flows_checked                        | Total                     | 291
+flow.mgr.flows_notimeout                      | Total                     | 291
+tcp.memuse                                    | Total                     | 606208
+tcp.reassembly_memuse                         | Total                     | 98304
+flow.memuse                                   | Total                     | 7394304

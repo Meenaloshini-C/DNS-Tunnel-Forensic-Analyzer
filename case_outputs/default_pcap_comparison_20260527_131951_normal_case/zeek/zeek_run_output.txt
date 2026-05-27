@@ -1,0 +1,3 @@
+Command: "/opt/zeek/bin/zeek" -Cr "/home/meenaloshini/Documents/HD_DNS_Tunneling_Forensics/case_outputs/default_pcap_comparison_20260527_131951_normal_case/evidence/normal_ctu_dns.pcap"
+Return code: 0
+

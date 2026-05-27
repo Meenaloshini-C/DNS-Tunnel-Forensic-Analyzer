@@ -1,0 +1,21 @@
+27/5/2026 -- 13:20:16 - <Notice> - This is Suricata version 6.0.4 RELEASE running in USER mode
+27/5/2026 -- 13:20:16 - <Info> - CPUs/cores online: 1
+27/5/2026 -- 13:20:17 - <Info> - fast output device (regular) initialized: fast.log
+27/5/2026 -- 13:20:17 - <Info> - eve-log output device (regular) initialized: eve.json
+27/5/2026 -- 13:20:17 - <Info> - stats output device (regular) initialized: stats.log
+27/5/2026 -- 13:20:17 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+27/5/2026 -- 13:20:17 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+27/5/2026 -- 13:20:17 - <Info> - Threshold config parsed: 0 rule(s) found
+27/5/2026 -- 13:20:17 - <Info> - 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+27/5/2026 -- 13:20:17 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+27/5/2026 -- 13:20:17 - <Warning> - [ERRCODE: SC_ERR_INITIALIZATION(45)] - Unix socket: UNIX socket bind(/var/run/suricata-command.socket) error: Address already in use
+27/5/2026 -- 13:20:17 - <Warning> - [ERRCODE: SC_ERR_INITIALIZATION(45)] - Unable to create unix command socket
+27/5/2026 -- 13:20:17 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+27/5/2026 -- 13:20:17 - <Info> - Starting file run for /home/meenaloshini/Documents/HD_DNS_Tunneling_Forensics/case_outputs/suspicious_case_20260527_132013/evidence/suspicious_dnscat2_1hr.pcap
+27/5/2026 -- 13:20:17 - <Info> - No packets with invalid checksum, assuming checksum offloading is NOT used
+27/5/2026 -- 13:20:17 - <Info> - pcap file /home/meenaloshini/Documents/HD_DNS_Tunneling_Forensics/case_outputs/suspicious_case_20260527_132013/evidence/suspicious_dnscat2_1hr.pcap end of file reached (pcap err code 0)
+27/5/2026 -- 13:20:17 - <Notice> - Signal Received.  Stopping engine.
+27/5/2026 -- 13:20:17 - <Info> - time elapsed 0.319s
+27/5/2026 -- 13:20:17 - <Notice> - Pcap-file module read 1 files, 14806 packets, 2225836 bytes
+27/5/2026 -- 13:20:17 - <Info> - Alerts: 0
+27/5/2026 -- 13:20:17 - <Info> - cleaning up signature grouping structure... complete

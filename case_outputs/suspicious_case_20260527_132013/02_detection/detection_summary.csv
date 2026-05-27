@@ -1,0 +1,2 @@
+total_dns_rows,high_risk_rows,medium_risk_rows,low_risk_rows,normal_rows,average_score,maximum_score,top_base_domain,top_source_ip,top_destination_ip
+14489,13783,0,126,580,78.74,82,cisco-update.com,10.20.57.3,10.20.57.3

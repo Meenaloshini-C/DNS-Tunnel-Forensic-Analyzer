@@ -1,0 +1,81 @@
+DNS Tunnel Forensic Analyzer - Dependencies and Environment
+
+Recommended Operating System:
+Ubuntu Desktop 22.04 LTS or Ubuntu Desktop 24.04 LTS
+
+Tested Environment:
+Ubuntu Linux virtual machine
+
+Required System Tools:
+- Python 3
+- TShark
+- Zeek
+- Suricata
+- jq
+- tree
+
+Install common system tools:
+
+sudo apt update
+sudo apt install -y python3 python3-pip python3-venv tshark wireshark suricata jq tree
+
+Zeek Note:
+Zeek may need separate installation depending on the Ubuntu version. In this project, Zeek was installed under:
+
+/opt/zeek/bin/zeek
+
+The backend can use this path as a fallback.
+
+Python Dependencies:
+The Python dependencies are listed in requirements.txt.
+
+Required Python packages:
+- streamlit
+- pandas
+- matplotlib
+- reportlab
+- tabulate
+
+Create and activate virtual environment:
+
+python3 -m venv venv
+source venv/bin/activate
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Purpose of Python Packages:
+
+streamlit:
+Used to create the local web interface.
+
+pandas:
+Used to process CSV and TSV files.
+
+matplotlib:
+Used to generate charts.
+
+reportlab:
+Used to generate professional PDF reports.
+
+tabulate:
+Used to generate Markdown tables for comparison reports.
+
+External Tool Purpose:
+
+TShark:
+Extracts DNS fields from PCAP files.
+
+Zeek:
+Generates structured forensic logs such as dns.log and conn.log.
+
+Suricata:
+Generates IDS-style eve.json DNS and flow events.
+
+Important Submission Note:
+Do not include the venv folder in the final zip file. The evaluator can recreate the environment using requirements.txt.
+
+Run Command:
+
+streamlit run app.py

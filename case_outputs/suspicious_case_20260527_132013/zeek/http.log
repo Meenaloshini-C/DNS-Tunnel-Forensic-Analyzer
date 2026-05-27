@@ -1,0 +1,21 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	http
+#open	2026-05-27-13-20-14
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	trans_depth	method	host	uri	referrer	version	user_agent	origin	request_body_len	response_body_len	status_code	status_msg	info_code	info_msg	tags	username	password	proxied	orig_fuids	orig_filenames	orig_mime_types	resp_fuids	resp_filenames	resp_mime_types
+#types	time	string	addr	port	addr	port	count	string	string	string	string	string	string	string	count	count	count	string	count	string	set[enum]	string	string	set[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]	vector[string]
+1623213040.091771	C9JKovETv7hGLOvV6	10.20.57.3	59104	35.224.170.84	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623213340.081831	CpAYsn2wpt2U7h7X22	10.20.57.3	35170	35.232.111.17	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623213660.092118	Ce4vCE1jERJ8hk60rd	10.20.57.3	35174	35.232.111.17	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623213960.131855	Ch8IMtNrbojrebL78	10.20.57.3	51920	34.122.121.32	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623214261.229404	ChL1JAotU4NDalgf2	10.20.57.3	51922	34.122.121.32	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623214560.164985	Caiimq29ORF5NV2hMd	10.20.57.3	35180	35.232.111.17	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623214860.092602	CRl2F13uJPdGr22qu8	10.20.57.3	59118	35.224.170.84	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623215160.088582	C6PXa61Q0E3V9FqGuh	10.20.57.3	59120	35.224.170.84	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623215467.216158	C5WKU93gX1hxclBMN2	10.20.57.3	51930	34.122.121.32	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623215760.091102	CtKZIZ74DWxF2ogb	10.20.57.3	59124	35.224.170.84	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623216060.089401	Cw6JNu4ZyDO56ajSnh	10.20.57.3	59126	35.224.170.84	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+1623216360.088466	CHPtWBrKeETekhAf	10.20.57.3	51936	34.122.121.32	80	1	GET	connectivity-check.ubuntu.com	/	-	1.1	-	-	0	0	204	No Content	-	-	(empty)	-	-	-	-	-	-	-	-	-
+#close	2026-05-27-13-20-16

@@ -1,0 +1,11 @@
+Command: "/usr/bin/suricata" -r "/home/meenaloshini/Documents/HD_DNS_Tunneling_Forensics/case_outputs/normal_case_20260527_132028/evidence/normal_ctu_dns.pcap" -l "/home/meenaloshini/Documents/HD_DNS_Tunneling_Forensics/case_outputs/normal_case_20260527_132028/suricata"
+Return code: 0
+
+27/5/2026 -- 13:20:30 - <Notice> - This is Suricata version 6.0.4 RELEASE running in USER mode
+27/5/2026 -- 13:20:30 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+27/5/2026 -- 13:20:30 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+27/5/2026 -- 13:20:30 - <Warning> - [ERRCODE: SC_ERR_INITIALIZATION(45)] - Unix socket: UNIX socket bind(/var/run/suricata-command.socket) error: Address already in use
+27/5/2026 -- 13:20:30 - <Warning> - [ERRCODE: SC_ERR_INITIALIZATION(45)] - Unable to create unix command socket
+27/5/2026 -- 13:20:30 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+27/5/2026 -- 13:20:30 - <Notice> - Signal Received.  Stopping engine.
+27/5/2026 -- 13:20:30 - <Notice> - Pcap-file module read 1 files, 5966 packets, 677481 bytes

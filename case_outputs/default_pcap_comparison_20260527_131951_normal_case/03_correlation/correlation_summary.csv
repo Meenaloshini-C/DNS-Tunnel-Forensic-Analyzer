@@ -1,0 +1,2 @@
+timeline_rows,ioc_rows,zeek_dns_queries,zeek_conn_rows,suricata_dns_events,suricata_flow_events,suricata_alert_events
+6,0,212,1796,5966,1785,0

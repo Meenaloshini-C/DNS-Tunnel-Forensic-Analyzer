@@ -1,0 +1,16 @@
+HD DNS Tunneling Forensics - Dataset Source Notes
+
+Suspicious Dataset
+File name: suspicious_dnscat2_1hr.pcap
+Source: Active Countermeasures - Malware of the Day: dnscat2 DNS Tunneling
+Dataset type: Lab-generated suspicious DNS tunneling PCAP
+Purpose: Used as the suspicious evidence file for offline forensic analysis.
+Safety note: Source states the PCAPs are safe standard PCAP files and do not include actual malware.
+Recorded SHA-256: b1056baaa15c441aa9fadd23885818db069f3cc5b560dc4f8a184d3494f3d3bd
+
+Normal Baseline Dataset
+File name: normal_ctu_dns.pcap
+Source: Stratosphere IPS / Malware Capture Facility Project - CTU-Normal-4-only-DNS
+Dataset type: Normal DNS-only PCAP from a real network capture
+Purpose: Used as the benign baseline for comparison against suspicious DNS tunneling traffic.
+Recorded SHA-256: 7fbefbe1a18867bc683f59890cbc0124e5f6166e5aa13035fcf1ccf2f06f7ae4

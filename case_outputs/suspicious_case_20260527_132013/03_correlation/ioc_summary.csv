@@ -1,0 +1,5 @@
+base_domain,source_ip,destination_ip,high_risk_count,average_score,maximum_score,query_types_observed,example_query,forensic_interpretation
+cisco-update.com,10.20.57.3,10.10.2.22,4112,81.96,82,MX(15):1368; TXT(16):1396; CNAME(5):1348,fbf3016cb14677353892920dd5d170e4a0.cisco-update.com,High-risk DNS tunneling indicator group
+cisco-update.com,10.10.2.22,10.20.57.3,4110,81.96,82,MX(15):1367; TXT(16):1395; CNAME(5):1348,fbf3016cb14677353892920dd5d170e4a0.cisco-update.com,High-risk DNS tunneling indicator group
+cisco-update.com,10.20.57.3,10.10.2.21,2781,81.99,82,CNAME(5):884; MX(15):946; TXT(16):951,3f79018ea0b1458e2769c614d5a2634f72.cisco-update.com,High-risk DNS tunneling indicator group
+cisco-update.com,10.10.2.21,10.20.57.3,2780,81.99,82,CNAME(5):883; MX(15):946; TXT(16):951,3f79018ea0b1458e2769c614d5a2634f72.cisco-update.com,High-risk DNS tunneling indicator group

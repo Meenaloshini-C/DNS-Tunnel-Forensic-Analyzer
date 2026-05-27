@@ -1,0 +1,13 @@
+reason,count
+long DNS label,13783
+very high repeated queries to same base domain,13783
+hex-like encoded first label,13783
+high entropy/random-looking query,13745
+TXT query can be abused for data transfer,4693
+MX query is unusual for repeated client-side tunneling patterns,4627
+CNAME query can be used in tunneling-style redirection patterns,4463
+repeated queries to same base domain,568
+moderate entropy,238
+many DNS labels/subdomains,140
+multiple queries to same base domain,136
+long DNS query,20

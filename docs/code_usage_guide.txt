@@ -1,0 +1,86 @@
+DNS Tunnel Forensic Analyzer - Code Usage Guide
+
+Main Code Files:
+
+1. app.py
+This file contains the Streamlit web interface. It allows the user to select or upload a PCAP file, run single-PCAP analysis, and run suspicious vs normal comparison analysis.
+
+2. scripts/toolkit_engine.py
+This file contains the backend forensic engine. It runs evidence preservation, TShark extraction, Zeek log generation, Suricata event generation, DNS feature extraction, DNS tunneling detection, evidence correlation, report generation, and comparison chart generation.
+
+How app.py connects to toolkit_engine.py:
+
+app.py imports the backend functions:
+
+from scripts.toolkit_engine import run_full_pipeline, generate_comparison_report
+
+When the user clicks Run Single PCAP Analysis, app.py calls:
+
+run_full_pipeline()
+
+When the user clicks Run Default Comparison, app.py runs the full pipeline for both suspicious and normal PCAP files, then calls:
+
+generate_comparison_report()
+
+Important Backend Functions:
+
+1. run_full_pipeline()
+Runs the full forensic workflow from evidence preservation to final report generation.
+
+2. preserve_evidence()
+Copies the selected PCAP into the case folder and calculates its SHA-256 hash.
+
+3. tshark_dns_export()
+Runs TShark and extracts DNS fields into dns_fields.tsv.
+
+4. generate_zeek_logs()
+Runs Zeek and generates dns.log and conn.log.
+
+5. generate_suricata_events()
+Runs Suricata and generates eve.json.
+
+6. feature_extraction()
+Calculates DNS features such as query length, label count, maximum label length, entropy, and base domain.
+
+7. dns_tunneling_detection()
+Applies custom scoring logic to identify suspicious DNS tunneling indicators.
+
+8. evidence_correlation()
+Correlates Python detection results with Zeek and Suricata outputs.
+
+9. generate_final_report()
+Generates final TXT, Markdown, PDF reports, and charts.
+
+10. generate_comparison_report()
+Compares suspicious and normal PCAP results and creates comparison charts.
+
+Detection Logic:
+
+The DNS tunneling detector assigns scores based on:
+- Long DNS query length
+- Long DNS label length
+- High entropy/random-looking subdomains
+- TXT query usage
+- MX query usage
+- CNAME query usage
+- Repeated base domain
+- Hex-like encoded first label
+- NXDOMAIN response code
+
+Risk Levels:
+- HIGH: score 70 and above
+- MEDIUM: score 40 to 69
+- LOW: score 20 to 39
+- NORMAL: below 20
+
+How to Demonstrate the Code:
+
+1. Open app.py and explain that it is the web interface.
+2. Open scripts/toolkit_engine.py and explain that it is the backend forensic engine.
+3. Run streamlit run app.py.
+4. Select Suspicious sample PCAP and run analysis.
+5. Show detection summary, IOC summary, evidence timeline, final report, and charts.
+6. Run Default Suspicious vs Normal Comparison and show comparison charts.
+
+Short Explanation:
+The project converts a manual PCAP analysis workflow into an automated local forensic toolkit. The frontend is built using Streamlit, and the backend integrates TShark, Zeek, Suricata, and Python detection modules.

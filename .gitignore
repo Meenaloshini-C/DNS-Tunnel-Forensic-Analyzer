@@ -1,0 +1,8 @@
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+uploaded_pcaps/
+case_outputs/uploaded_case_*/
+.git/

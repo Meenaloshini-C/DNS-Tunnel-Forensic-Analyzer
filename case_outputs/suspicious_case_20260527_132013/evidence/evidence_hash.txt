@@ -1,0 +1,7 @@
+DNS Tunnel Forensic Analyzer - Evidence Preservation
+======================================================================
+Evidence file: suspicious_dnscat2_1hr.pcap
+Evidence path: /home/meenaloshini/Documents/HD_DNS_Tunneling_Forensics/case_outputs/suspicious_case_20260527_132013/evidence/suspicious_dnscat2_1hr.pcap
+File size bytes: 2462756
+SHA-256: b1056baaa15c441aa9fadd23885818db069f3cc5b560dc4f8a184d3494f3d3bd
+Preserved at: 2026-05-27T13:20:13.674059
