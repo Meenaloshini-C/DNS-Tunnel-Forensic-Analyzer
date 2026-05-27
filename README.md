@@ -126,7 +126,7 @@ HD_DNS_Tunneling_Forensics_Final/
 
 ## 8. Main Code Files
 
-### 8.1 `app.py`
+### `app.py`
 
 `app.py` is the Streamlit web interface.
 
@@ -147,7 +147,7 @@ It allows the user to:
 
 The frontend does not contain the main forensic logic. It calls the backend functions from `scripts/toolkit_engine.py`.
 
-### 8.2 `scripts/toolkit_engine.py`
+### `scripts/toolkit_engine.py`
 
 `toolkit_engine.py` is the backend forensic engine.
 
@@ -178,8 +178,6 @@ evidence_correlation()
 generate_final_report()
 ```
 
----
-
 ## 9. Backend Workflow
 
 When the user clicks **Run Analysis**, the backend follows this workflow:
@@ -200,7 +198,7 @@ Selected PCAP
 
 ## 10. Backend Module Explanation
 
-### 10.1 Evidence Preservation
+### Evidence Preservation
 
 Function:
 
@@ -220,7 +218,7 @@ Purpose:
 
 Evidence preservation is important in digital forensics because the hash value can be used to verify that the evidence file has not changed during analysis.
 
-### 10.2 TShark DNS Export
+### TShark DNS Export
 
 Function:
 
@@ -249,7 +247,7 @@ Purpose:
 
 The TShark output converts packet-level DNS evidence into a structured TSV file that can be processed by Python.
 
-### 10.3 Zeek Log Generation
+### Zeek Log Generation
 
 Function:
 
@@ -277,7 +275,7 @@ Purpose:
 
 Zeek provides structured forensic network logs. `dns.log` helps review DNS queries, query types, and responses. `conn.log` helps confirm source and destination communication.
 
-### 10.4 Suricata Event Generation
+### Suricata Event Generation
 
 Function:
 
@@ -297,7 +295,7 @@ Purpose:
 
 Suricata provides IDS-style event data, including DNS events, flow events, and alerts if any are generated. Even when default alerts are not generated, Suricata DNS and flow metadata still supports forensic correlation.
 
-### 10.5 DNS Feature Extraction
+### DNS Feature Extraction
 
 Function:
 
@@ -331,7 +329,7 @@ Purpose:
 
 This module prepares raw DNS evidence for automated detection by converting each DNS query into measurable forensic features.
 
-### 10.6 DNS Tunneling Detection
+### DNS Tunneling Detection
 
 Function:
 
@@ -374,7 +372,7 @@ Purpose:
 
 This module identifies DNS records that show behaviour consistent with DNS tunneling or covert DNS communication.
 
-### 10.7 Evidence Correlation
+### Evidence Correlation
 
 Function:
 
@@ -423,7 +421,7 @@ The IOC summary includes:
 - Example query
 - Forensic interpretation
 
-### 10.8 Final Report Generation
+### Final Report Generation
 
 Function:
 
@@ -454,7 +452,7 @@ Purpose:
 
 This module converts technical evidence into final report material. It includes case information, detection results, correlation results, IOC summary, charts, forensic conclusion, limitations, and countermeasures.
 
-### 10.9 Suspicious vs Normal Comparison
+### Suspicious vs Normal Comparison
 
 Function:
 
@@ -478,13 +476,12 @@ Purpose:
 
 The comparison mode validates the detector by checking whether suspicious DNS tunneling traffic produces higher risk scores than normal DNS traffic.
 
----
 
 ## 11. Input PCAP Files
 
 The project includes two sample PCAP files.
 
-### 11.1 Suspicious PCAP
+### Suspicious PCAP
 
 ```text
 pcap/suspicious_dnscat2_1hr.pcap
@@ -494,7 +491,7 @@ Purpose:
 
 This is used as the suspicious DNS tunneling dataset.
 
-### 11.2 Normal Baseline PCAP
+### Normal Baseline PCAP
 
 ```text
 pcap/normal_ctu_dns.pcap
@@ -506,11 +503,9 @@ This is used as the normal DNS baseline dataset.
 
 The tool also allows the user to upload a new PCAP file through the Streamlit interface.
 
----
-
 ## 12. Requirements
 
-### 12.1 Operating System
+### Operating System
 
 Recommended:
 
@@ -518,7 +513,7 @@ Recommended:
 Ubuntu Desktop 22.04 LTS or Ubuntu Desktop 24.04 LTS
 ```
 
-### 12.2 System Tools
+### System Tools
 
 Required system tools:
 
@@ -544,7 +539,7 @@ Zeek may need separate installation depending on the Ubuntu version. In this pro
 
 The backend can use this path as a fallback.
 
-### 12.3 Python Packages
+### Python Packages
 
 Python packages are listed in `requirements.txt`:
 
@@ -602,11 +597,10 @@ Open the browser link:
 http://localhost:8501
 ```
 
----
 
 ## 14. Usage Instructions
 
-### 14.1 Single PCAP Analysis
+### Single PCAP Analysis
 
 1. Open the Streamlit interface.
 2. Select **Single PCAP Analysis** from the sidebar.
@@ -629,7 +623,7 @@ Displayed results include:
 - PDF report download
 - Generated charts
 
-### 14.2 Default Suspicious vs Normal Comparison
+### Default Suspicious vs Normal Comparison
 
 1. Open the Streamlit interface.
 2. Select **Default Suspicious vs Normal Comparison** from the sidebar.
@@ -648,7 +642,7 @@ Purpose:
 
 This mode helps validate the tool by showing whether the suspicious PCAP produces higher risk scores than the normal baseline PCAP.
 
----
+
 
 ## 15. Output File Explanation
 
@@ -664,7 +658,7 @@ Example:
 case_outputs/suspicious_case_20260527_120000/
 ```
 
-### 15.1 Evidence Folder
+### Evidence Folder
 
 ```text
 evidence/evidence_hash.txt
@@ -678,7 +672,7 @@ Contains:
 - SHA-256 hash
 - Preservation timestamp
 
-### 15.2 TShark Folder
+### TShark Folder
 
 ```text
 tshark/dns_fields.tsv
@@ -686,7 +680,7 @@ tshark/dns_fields.tsv
 
 Contains extracted DNS packet fields.
 
-### 15.3 Zeek Folder
+### Zeek Folder
 
 ```text
 zeek/dns.log
@@ -695,7 +689,7 @@ zeek/conn.log
 
 Contains structured forensic network logs.
 
-### 15.4 Suricata Folder
+### Suricata Folder
 
 ```text
 suricata/eve.json
@@ -703,7 +697,7 @@ suricata/eve.json
 
 Contains IDS-style DNS and flow event data.
 
-### 15.5 Feature Extraction Folder
+### Feature Extraction Folder
 
 ```text
 01_feature_extraction/clean_dns_features.csv
@@ -711,7 +705,7 @@ Contains IDS-style DNS and flow event data.
 
 Contains DNS features calculated from TShark output.
 
-### 15.6 Detection Folder
+### Detection Folder
 
 ```text
 02_detection/detection_report.csv
@@ -721,7 +715,7 @@ Contains DNS features calculated from TShark output.
 
 Contains DNS tunneling detection results.
 
-### 15.7 Correlation Folder
+### Correlation Folder
 
 ```text
 03_correlation/evidence_timeline.csv
@@ -731,7 +725,7 @@ Contains DNS tunneling detection results.
 
 Contains correlated evidence, IOC summary, and correlation summary.
 
-### 15.8 Final Report Folder
+### Final Report Folder
 
 ```text
 04_final_report/final_summary.txt
@@ -742,11 +736,11 @@ Contains correlated evidence, IOC summary, and correlation summary.
 
 Contains final report outputs and charts.
 
----
+
 
 ## 16. How to Interpret Key Outputs
 
-### 16.1 Detection Summary
+### Detection Summary
 
 The detection summary provides:
 
@@ -761,7 +755,7 @@ The detection summary provides:
 - Top source IP
 - Top destination IP
 
-### 16.2 Detection Report
+### Detection Report
 
 The detection report gives row-level details for each DNS query, including:
 
@@ -776,7 +770,7 @@ The detection report gives row-level details for each DNS query, including:
 - Risk level
 - Detection reasons
 
-### 16.3 IOC Summary
+### IOC Summary
 
 IOC means Indicator of Compromise.
 
@@ -797,7 +791,7 @@ It also shows:
 
 The `example_query` field gives a representative suspicious query from the IOC group. It helps the investigator quickly understand the DNS pattern without reviewing thousands of rows.
 
-### 16.4 Evidence Timeline
+### Evidence Timeline
 
 The evidence timeline prioritises HIGH and MEDIUM risk DNS events. It records:
 
@@ -815,7 +809,7 @@ Purpose:
 
 The timeline supports forensic interpretation by showing when suspicious activity occurred and whether the same evidence appears in multiple tools.
 
-### 16.5 Final PDF Report
+### Final PDF Report
 
 The PDF report contains:
 
@@ -830,7 +824,7 @@ The PDF report contains:
 - Limitations
 - Charts
 
----
+
 
 ## 17. Example Interpretation
 
@@ -845,7 +839,7 @@ For the suspicious DNS tunneling PCAP, the tool may identify:
 
 For the normal baseline PCAP, the tool should produce fewer or zero high-risk rows and show more common DNS behaviour such as standard A/AAAA queries to normal domains.
 
----
+
 
 ## 18. Limitations
 
@@ -858,7 +852,7 @@ The tool has the following limitations:
 - Some legitimate applications can generate unusual DNS patterns, so baseline comparison is important.
 - The tool identifies behaviour consistent with DNS tunneling; it does not claim malware attribution by itself.
 
----
+
 
 ## 19. Countermeasures Recommended by the Tool
 
@@ -875,7 +869,7 @@ Recommended countermeasures include:
 - Review DNS logs regularly.
 - Consider monitoring for DNS over HTTPS and DNS over TLS usage.
 
----
+
 
 ## 20. How to Demonstrate the Tool
 
@@ -915,7 +909,7 @@ http://localhost:8501
    - Average suspicious score comparison chart
    - Risk distribution comparison chart
 
----
+
 
 ## 21. How to Zip for Submission
 
@@ -937,7 +931,7 @@ The final upload file should be:
 HD_DNS_Tunneling_Forensics_Final.zip
 ```
 
----
+
 
 ## 22. Project Contribution Summary
 
@@ -958,7 +952,7 @@ The contribution includes:
 
 This makes the project a practical forensic tool that supports investigation, evidence interpretation, and defensive recommendations.
 
----
+
 
 ## 23. Conclusion
 
